@@ -78,9 +78,6 @@
     - [ ] Tests added
     - [ ] Manual testing performed
 
-    ## Screenshots
-    <!-- Add if UI changes -->
-
     ## Checklist
     - [ ] Code follows guidelines
     - [ ] Tests passing
