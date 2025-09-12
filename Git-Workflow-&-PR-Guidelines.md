@@ -6,7 +6,9 @@
 | fix  | Bug fixes   |
 | refactor  | Code improvements   |
 | docs  | Documentation updates   |
-| test  | Improving automated test|
+| test  | Improve automated test|
+| merge  | Merge code from other brunch|
+
 
 | Scopes | Description|
 |----------|----------|
