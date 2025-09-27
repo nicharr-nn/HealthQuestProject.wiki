@@ -23,7 +23,7 @@
 
 **Examples:**
 
-`feat/auth/google-oauth`
+`feature/auth/google-oauth`
 
 `fix/user/role-selection`
 
