@@ -12,4 +12,4 @@ HealthQuest is a fitness platform combining structured programs, gamification, a
 ## Presentation Videos
 * [Sprint 1 Video](https://youtu.be/BBNlZON-X2w)
 * [Sprint 2 Video](https://youtu.be/cIoz36xq_w0)
-* Sprint 3 Video
+* [Sprint 3 Video](https://www.youtube.com/watch?v=2AUm4I3e7Sc)
