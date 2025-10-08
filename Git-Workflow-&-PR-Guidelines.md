@@ -46,7 +46,9 @@
 **Format:** `type(scope): short description`
 
 **Examples:**
-`feat(auth): add Google OAuth integration`
+
+
+`feature(auth): add Google OAuth integration`
 
 `fix(user): validate role selection`
 
@@ -69,18 +71,28 @@
     ## Description
     Briefly describe what this PR does
 
-    ## Type
-    - [ ] feat
-    - [ ] fix
-    - [ ] refactor
-    - [ ] docs
-    - [ ] test
+    ## Type of Change
+    - [ ] feat (new functionality)
+    - [ ] fix (non-breaking change that fixes an issue)
+    - [ ] refactor (code restructuring without changing functionality)
+    - [ ] docs (updates to documentation or comments)
+    - [ ] test (adding or updating tests)
+    - [ ] style (code style improvements, formatting)
+    - [ ] chore (build process, dependency updates)
 
-    ## Testing
-    - [ ] Tests added
-    - [ ] Manual testing performed
+    ## Testing Checklist
+    Briefly describe what we need to check from your code
 
-    ## Checklist
-    - [ ] Code follows guidelines
-    - [ ] Tests passing
-    - [ ] Documentation updated
+    ## Technical Checklist
+    - [ ] Code follows project style guidelines
+    - [ ] No console errors in browser developer tools
+    - [ ] API endpoints return expected status codes
+    - [ ] Database migrations (if any) work correctly
+    - [ ] No security vulnerabilities introduced
+    - [ ] Error handling implemented where needed
+
+    ## Database Changes
+    - [ ] No changes to database schema
+    - [ ] New migrations added
+    - [ ] Existing migrations modified
+    - [ ] Data migrations needed
