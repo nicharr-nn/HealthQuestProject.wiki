@@ -5,7 +5,7 @@ HealthQuest is a fitness platform combining structured programs, gamification, a
 | Document | Description|
 |----------|----------|
 | [Proposal](https://docs.google.com/document/d/1vXIiyc-Zzh6-BkXbmlyInKodo24kFYU61qURDqqf0pY/edit?usp=sharing)   |  proposal document of this project. |
-| [Jira](https://ku-team-eiriougg.atlassian.net/jira/software/projects/SCRUM/boards/1?atlOrigin=eyJpIjoiMjQ2NDQwMzJiMzBlNGQ4OWJhZWM4ZWUxYTY0MDI4ZjkiLCJwIjoiaiJ9) | board of this project |
+| [Jira](https://ku-team-zj0u7j13.atlassian.net/jira/software/projects/HEAL/boards/34/backlog?atlOrigin=eyJpIjoiOWViMTkxMjc0YzQ1NDlkMWI5MDhhOTI4ODcwMjlkNzkiLCJwIjoiaiJ9) | board of this project |
 | [Design & Technical](https://docs.google.com/document/d/1Gj04CL6BiUkqJZ6Amb45Ux12_unahntOFQEGT78VutI/edit?tab=t.jidsgoj7k8r2) | Architecture, API, Diagrams|
 | [Sprint](https://docs.google.com/document/d/1oqTFZN1pVtgimTNsYqy-JDA8ltzV4f2TBtPgzkvY3B8/edit?usp=sharing) | Sprint review and retrospective |
 
