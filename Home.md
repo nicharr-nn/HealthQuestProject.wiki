@@ -9,7 +9,7 @@ HealthQuest is a fitness platform combining structured programs, gamification, a
 | [Design & Technical](https://docs.google.com/document/d/1Gj04CL6BiUkqJZ6Amb45Ux12_unahntOFQEGT78VutI/edit?tab=t.jidsgoj7k8r2) | Architecture, API, Diagrams|
 | [Sprint](https://docs.google.com/document/d/1oqTFZN1pVtgimTNsYqy-JDA8ltzV4f2TBtPgzkvY3B8/edit?usp=sharing) | Sprint review and retrospective |
 
-## Presentation Videos
+## Videos
 ### Sprint Videos
 * [Sprint 1 Video](https://youtu.be/BBNlZON-X2w)
 * [Sprint 2 Video](https://youtu.be/cIoz36xq_w0)
@@ -17,6 +17,6 @@ HealthQuest is a fitness platform combining structured programs, gamification, a
 * [Sprint 4 Video](https://youtu.be/Q6NnY4H9ZYk)
 * [Sprint 5 Video](https://youtu.be/nJd6YjucWB0)
 
-### Final Video presentation
+### Video presentation
 * [Video for Software Demonstration](https://youtu.be/t_z9tkkKaJs)
 * [Video for Software Development](https://youtu.be/UhQAawLS7ko)
